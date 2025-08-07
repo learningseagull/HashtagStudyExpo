@@ -2,6 +2,7 @@
   "expo": {
     "name": "HashtagStudyExpo",
     "slug": "HashtagStudyExpo",
+    "scheme": "hashtagstudyexpo",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
@@ -16,14 +17,25 @@
       "supportsTablet": true
     },
     "android": {
+      "package": "com.anonymous.HashtagStudyExpo",
+      "edgeToEdgeEnabled": true,
       "adaptiveIcon": {
         "foregroundImage": "./assets/adaptive-icon.png",
         "backgroundColor": "#ffffff"
-      },
-      "edgeToEdgeEnabled": true
+      }
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "plugins": [
+      "expo-notifications"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "f632933f-6ab1-47a7-8acb-0b0b8e212d7b"
+      },
+      "YT_API_KEY": ""
+    },
+    "owner": "hurryup333"
   }
 }
